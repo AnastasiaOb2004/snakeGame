@@ -1,0 +1,104 @@
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation{
+    display: flex;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#arrow-right{
+    transform: translate(-120%);
+    cursor: pointer;
+}
+
+#arrow-left{
+    transform: translate(150%);
+    cursor: pointer;
+}
+
+#start-background {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 500px;
+    background-color: black;
+}
+
+#start-game {
+    position: absolute;
+    color: aliceblue;
+    cursor: pointer;
+    font-size: 30px;
+    transform: translate(130%);
+    top: 400px;
+}
+
+#image-snake {
+    width: 500px;
+    height: auto;
+}
+
+#snake-game {
+    position: relative;
+}
+
+#board {
+   z-index: 0;
+}
+
+#previous-project,  #next-project {
+    text-decoration: none;
+    color: black;
+}
+
+#start-game:hover,  #previous-project:hover,  #next-project:hover{
+    color: rgb(121, 253, 121);
+    transition: color 0.5s ease;
+}
+
+#restart-button:hover{
+    background-color: rgb(121, 253, 121);
+    transition: background-color 0.5s ease;
+}
+
+#restart-button {
+    position: absolute;
+    top: 520px;
+    left: 41%;
+    width: 100px;
+    height: 30px;
+    background-color: aliceblue;
+    cursor: pointer;
+    z-index: 1;
+}
+
+#score {
+    position: absolute;
+    top: 10px;
+    left: 80%;
+    font-size: 18px;
+    color: white;
+    padding: 5px 10px;
+    z-index: 1;
+}
+
+#game-over{
+    position: absolute;
+    top: 90px;
+    left: 19%;
+    font-size: 60px;
+    color: white;
+    padding: 5px 10px;
+    z-index: 1;
+}
+
+.hidden {
+    display: none;
+}
